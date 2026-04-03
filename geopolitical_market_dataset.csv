@@ -1,0 +1,66 @@
+Category,Asset/Index,Region,Value_Mar2024,Value_Sep2024,Value_Jan2025,Value_Mar2025,YTD_Change_Pct,Notes
+Equity Index,S&P 500,USA,5254,5762,5868,5580,-4.9,Tariff fears drag tech & consumer
+Equity Index,NASDAQ 100,USA,18285,19891,21044,19200,-8.8,AI rally offset by rate uncertainty
+Equity Index,Dow Jones,USA,39566,42330,43350,41500,-4.3,Defensive tilt underway
+Equity Index,FTSE 100,UK,7952,8237,8533,8700,2.0,Energy/defense lift UK large caps
+Equity Index,DAX,Germany,18492,19148,21732,22200,2.2,Defense spending surge boosts industrials
+Equity Index,CAC 40,France,8205,7536,7974,7850,-1.6,Political uncertainty persists
+Equity Index,Nikkei 225,Japan,40369,38647,39500,35000,-11.4,Yen strengthening hurts exporters
+Equity Index,Hang Seng,Hong Kong,16511,20632,19688,23000,16.8,China stimulus + AI sector rally
+Equity Index,Shanghai Composite,China,3041,3336,3211,3350,4.3,State-backed buying supports floor
+Equity Index,SENSEX,India,74119,85571,77000,76500,-0.6,FII outflows pressured valuations
+Equity Index,Bovespa,Brazil,128105,135000,119000,130000,9.2,Commodity exports benefit
+Equity Index,JSE All Share,South Africa,77200,82100,80500,85000,5.6,Gold/platinum demand supports
+Commodity,Brent Crude (USD/bbl),Global,87.0,73.5,76.0,73.0,-3.9,Demand concerns offset supply risks
+Commodity,WTI Crude (USD/bbl),Global,83.2,69.8,74.0,70.0,-5.4,US production at record highs
+Commodity,Natural Gas (USD/MMBtu),Global,1.72,2.15,3.89,4.10,5.4,LNG demand surge from Europe/Asia
+Commodity,Gold (USD/oz),Global,2214,2650,2701,3100,14.8,Safe haven demand + central bank buying
+Commodity,Silver (USD/oz),Global,24.8,31.8,29.5,34.0,15.3,Industrial + monetary demand
+Commodity,Copper (USD/mt),Global,9100,9800,8800,9500,7.9,China stimulus demand
+Commodity,Aluminum (USD/mt),Global,2250,2580,2350,2600,10.6,Green energy transition demand
+Commodity,Wheat (USD/bushel),Global,560,520,530,545,2.8,Black Sea route uncertainty
+Commodity,Corn (USD/bushel),Global,435,410,445,450,1.1,US export dominance grows
+Commodity,Lithium Carbonate (USD/mt),Global,13500,10800,9500,10500,10.5,EV demand recovery
+Commodity,Uranium (USD/lb),Global,98,83,73,76,4.1,Nuclear renaissance interest
+Currency,EUR/USD,Eurozone,1.084,1.117,1.043,1.082,3.7,ECB-Fed divergence narrows
+Currency,USD/JPY,Japan,151.3,142.8,157.2,149.5,-4.9,BOJ normalization path
+Currency,GBP/USD,UK,1.263,1.338,1.252,1.294,3.4,UK growth resilience
+Currency,USD/CNY,China,7.23,7.09,7.32,7.26,-0.8,PBOC manages depreciation pressure
+Currency,USD/INR,India,83.5,83.7,86.5,85.9,-0.7,RBI intervention caps rupee weakness
+Currency,DXY (Dollar Index),USA,104.3,100.7,108.9,104.3,-4.2,Dollar retracement from peak
+Currency,USD/RUB,Russia,91.2,90.8,98.0,87.0,11.5,Oil revenue supports ruble
+Currency,USD/BRL,Brazil,4.99,5.44,6.01,5.78,-3.8,Fiscal concerns linger
+Bond Yield,US 10Y Treasury (%),USA,4.32,3.78,4.54,4.21,-0.33,Flight to safety bids
+Bond Yield,German Bund 10Y (%),Germany,2.29,2.12,2.37,2.69,0.32,Fiscal expansion priced in
+Bond Yield,UK Gilt 10Y (%),UK,4.03,3.98,4.57,4.65,0.08,Sticky inflation premium
+Bond Yield,Japan JGB 10Y (%),Japan,0.73,0.84,1.07,1.48,0.41,BOJ yield curve control exit
+Bond Yield,India G-Sec 10Y (%),India,7.02,6.74,6.68,6.65,-0.03,RBI easing cycle begins
+Bond Yield,China 10Y (%),China,2.27,2.04,1.65,1.82,0.17,PBOC stimulus keeps yields low
+Defense Sector,Rheinmetall (EUR),Germany,512,590,738,1050,42.3,Orders surge post-Ukraine
+Defense Sector,BAE Systems (GBP),UK,1245,1352,1483,1780,20.0,UK defense commitment
+Defense Sector,Lockheed Martin (USD),USA,452,512,498,505,1.4,F-35 backlog; domestic contracts
+Defense Sector,Leonardo (EUR),Italy,18.2,22.5,26.4,35.0,32.6,EU defense push beneficiary
+Defense Sector,Saab AB (SEK),Sweden,352,428,511,780,52.6,NATO expansion demand
+Energy Sector,ExxonMobil (USD),USA,112,116,109,112,2.8,Pioneer acquisition synergies
+Energy Sector,Shell (GBP),UK,27.5,26.2,27.0,27.5,1.9,LNG portfolio strength
+Energy Sector,TotalEnergies (EUR),France,62.3,60.1,59.0,66.0,11.9,Diversified energy mix
+Energy Sector,Saudi Aramco (SAR),Saudi Arabia,31.2,29.8,27.5,28.0,1.8,OPEC+ discipline key
+Energy Sector,Equinor (NOK),Norway,295,302,265,285,7.5,North Sea gas premium
+Geopolitical Risk,GPR Index (Global),Global,105,118,135,142,5.2,Elevated; multi-theater conflicts
+Geopolitical Risk,VIX (Volatility Index),USA,13.7,16.7,17.4,22.0,26.4,Tariff + geopolitical premium
+Geopolitical Risk,Red Sea Disruption Score,Global,0,85,90,80,-11.1,Houthi attacks; Suez alternatives
+Geopolitical Risk,Taiwan Strait Tension Score,Global,55,60,65,75,15.4,PLA exercises intensify
+Geopolitical Risk,Ukraine Conflict Intensity,Europe,80,75,70,65,-7.1,Ceasefire negotiations begin
+Geopolitical Risk,Middle East Escalation Index,Middle East,70,90,85,80,-5.9,Gaza + Iran proxy activity
+Trade & Supply Chain,Global Shipping Cost Index,Global,1850,2100,3200,2800,-12.5,Suez bypass adds 14 days
+Trade & Supply Chain,US-China Trade Deficit (USD bn),USA,-279,-290,-295,-310,5.1,New tariffs not yet biting
+Trade & Supply Chain,EU Defense Spend (% GDP avg),Europe,1.9,2.0,2.1,2.3,9.5,ReArm Europe initiative
+Trade & Supply Chain,Global FDI Flows Index,Global,100,98,95,88,-7.4,Reshoring accelerates
+Macro Indicator,US CPI YoY (%),USA,3.5,2.4,2.9,2.8,-0.1,Last mile disinflation sticky
+Macro Indicator,Eurozone CPI YoY (%),Eurozone,2.4,1.8,2.3,2.3,0.0,Energy base effects fade
+Macro Indicator,China CPI YoY (%),China,0.1,-0.4,0.5,0.4,-0.1,Deflationary pressure persists
+Macro Indicator,India CPI YoY (%),India,4.85,5.49,4.31,3.61,-0.7,Food price normalization
+Macro Indicator,Global PMI Manufacturing,Global,49.5,49.2,49.7,50.3,0.6,Marginal expansion
+Macro Indicator,US Fed Funds Rate (%),USA,5.50,5.00,4.50,4.50,0.0,Pause; watching labor market
+Macro Indicator,ECB Deposit Rate (%),Eurozone,4.00,3.50,3.00,2.50,-0.5,Easing cycle continues
+Macro Indicator,BOJ Policy Rate (%),Japan,0.10,0.25,0.50,0.50,0.0,Gradual normalization
